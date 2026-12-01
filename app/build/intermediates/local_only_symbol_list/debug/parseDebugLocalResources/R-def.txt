@@ -1,0 +1,21 @@
+R_DEF: Internal format may change without notice
+local
+color accent
+color card
+color navy
+color primary
+color primary_dark
+color success
+color surface
+color text_primary
+color text_secondary
+drawable primary_button
+drawable secondary_button
+drawable status_card
+id btnFlash
+id btnLoad
+id statusText
+id webView
+layout activity_main
+string app_name
+style Theme.DeviceFlasher

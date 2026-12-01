@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.example.deviceflasher.app-debug-36:/drawable_primary_button.xml.flat",
+        "source": "com.example.deviceflasher.app-main-38:/drawable/primary_button.xml"
+    },
+    {
+        "merged": "com.example.deviceflasher.app-debug-36:/layout_activity_main.xml.flat",
+        "source": "com.example.deviceflasher.app-main-38:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.deviceflasher.app-debug-36:/drawable_status_card.xml.flat",
+        "source": "com.example.deviceflasher.app-main-38:/drawable/status_card.xml"
+    },
+    {
+        "merged": "/home/pookie/.gradle/daemon/8.9/com.example.deviceflasher.app-debug-36:/layout_activity_main.xml.flat",
+        "source": "/home/pookie/.gradle/daemon/8.9/com.example.deviceflasher.app-main-38:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.deviceflasher.app-debug-36:/drawable_secondary_button.xml.flat",
+        "source": "com.example.deviceflasher.app-main-38:/drawable/secondary_button.xml"
+    }
+]

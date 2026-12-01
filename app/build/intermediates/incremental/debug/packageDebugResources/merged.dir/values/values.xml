@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#22D3EE</color>
+    <color name="card">#FFFFFF</color>
+    <color name="navy">#081A33</color>
+    <color name="primary">#4F46E5</color>
+    <color name="primary_dark">#3730A3</color>
+    <color name="success">#10B981</color>
+    <color name="surface">#F4F7FC</color>
+    <color name="text_primary">#10213A</color>
+    <color name="text_secondary">#68758A</color>
+    <string name="app_name">Device Flasher</string>
+    <style name="Theme.DeviceFlasher" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/navy</item>
+        <item name="android:navigationBarColor">#F4F7FC</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>

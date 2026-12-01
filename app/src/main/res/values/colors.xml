@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy">#081A33</color>
+    <color name="primary">#4F46E5</color>
+    <color name="primary_dark">#3730A3</color>
+    <color name="accent">#22D3EE</color>
+    <color name="surface">#F4F7FC</color>
+    <color name="card">#FFFFFF</color>
+    <color name="text_primary">#10213A</color>
+    <color name="text_secondary">#68758A</color>
+    <color name="success">#10B981</color>
+</resources>
